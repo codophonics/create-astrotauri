@@ -1,0 +1,32 @@
+{
+  "name": "@codophonics/create-astrotauri",
+  "version": "0.1.0",
+  "description": "Scaffold a new Astro + Tauri + Tailwind desktop app from the codophonics template.",
+  "bin": {
+    "create-astrotauri": "./bin/create-astrotauri.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "keywords": [
+    "astro",
+    "tauri",
+    "tailwind",
+    "scaffold",
+    "template",
+    "create"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "tiged": "^3.0.0"
+  }
+}
